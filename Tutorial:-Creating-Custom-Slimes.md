@@ -61,3 +61,5 @@ Inside of `bunny.json`, add the following:
 - *`favorite_entity` - The entity that will make the Slime produce double Plorts when eaten. This entity should be included in `entities`!
 -  *`negative_emit_effects` - Array of effects that will be emitted in a radius around the Slime when its happiness is low
 -  *`positive_emit_effects` - Array of effects that will be emitted in a radius around the Slime when its happiness is high
+
+*This property is optional, though you should at least have one food/entity included so the Slime can eat.
