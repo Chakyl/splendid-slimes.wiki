@@ -85,7 +85,6 @@ Inside of `bunny.json`, add the following:
       "count": 2,
       "weight": 3
     },
-
     {
       "item": "minecraft:rabbit_foot",
       "count": 1,
@@ -94,4 +93,74 @@ Inside of `bunny.json`, add the following:
   ]
 }
 ```
-- `type` - Must be set to `splendid_slimes:plort_ripping`
+- `type` - Must be set to `splendid_slimes:plort_ripping`.
+- `ingredient` - The item to be ripped. This can be anything, but should be set to a Plort. The `nbt` property specifies the plort data, and the `id` should match the breed.
+- `results` - An array of weighted items that are possible to rip from a Plort. The Plort Rippit will always output one of the entries, but the chance depends on the weights. In this example, the total of all `weight`s is `4`, so Rabbit Hide has a 3 in 4 chance to be produced from a Bunny Plort, while a Rabbit Foot has a 1 in 4 chance. You can have as many items as you want in this array, but up to 9 will show properly in JEI.
+
+## Plort Pressing
+Each Slime should have a recipe for turning Plorts into Slime Hearts. The Plort Press has the following schema:
+```
+{
+  "type": "splendid_slimes:plort_pressing",
+  "ingredients": [
+    {
+      "count": 64,
+      "item": "splendid_slimes:plort",
+      "nbt": {
+        "plort": {
+          "id": "splendid_slimes:bunny"
+        }
+      }
+    }
+  ],
+  "result": {
+    "item": "splendid_slimes:slime_heart",
+    "nbt": {
+      "slime": {
+        "id": "splendid_slimes:bunny"
+      }
+    }
+  }
+}
+```
+- `type` - Must be set to `splendid_slimes:plort_pressing`.
+- `ingredients` - An array of items for the input (top slot). This is an array right now to support multiple inputs (possibly) in the future, but for now only supports 1.
+- `result` - The resulting heart in the output slot.
+
+### Fusion
+Additionally, the Plort Press has support for fusing items into Slime Hearts in the bottom slot. This can be done for special breeds of Slimes, allowing for some sort of genetics/progression:
+```
+{
+  "type": "splendid_slimes:plort_pressing",
+  "ingredients": [
+    {
+      "item": "splendid_slimes:slime_heart",
+      "nbt": {
+        "slime": {
+          "id": "splendid_slimes:gold"
+        }
+      }
+    }
+  ],
+  "output": {
+    "item": "splendid_slimes:slime_heart",
+    "nbt": {
+      "slime": {
+        "id": "splendid_slimes:slimy"
+      }
+    }
+  },
+  "result": {
+    "item": "splendid_slimes:slime_heart",
+    "nbt": {
+      "slime": {
+        "id": "splendid_slimes:bunny"
+      }
+    }
+  }
+}
+```
+- `type` - Must be set to `splendid_slimes:plort_pressing`.
+- `ingredients` - An array of items for the input (top slot). This can be another Slime Heart or any type of item
+- `output` - The Slime Heart in the output slot that will be combined with the top slot.
+- `result` - The resulting heart in the output slot.
