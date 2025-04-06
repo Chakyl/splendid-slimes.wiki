@@ -164,3 +164,26 @@ Additionally, the Plort Press has support for fusing items into Slime Hearts in 
 - `ingredients` - An array of items for the input (top slot). This can be another Slime Heart or any type of item
 - `output` - The Slime Heart in the output slot that will be combined with the top slot.
 - `result` - The resulting heart in the output slot.
+
+# Assets
+The final step is creating art for your custom Slime! Unlike the previous steps that are done using Data Packs, assets are done using Resource Packs. 
+
+## Plort Assets
+
+in `splendid_slimes/textures/item/plort` add `bunny.png` for the Plort texture. If you aren't feeling particularly creative, you can recolor the basic Plort texture [here](https://github.com/Chakyl/splendid-slimes/blob/main/src/main/resources/assets/splendid_slimes/textures/item/plort/slimy.png). That said, for accessibility it's best to add a non-color detail so that color vision deficient players can differentiate between Plorts. 
+
+### Model Json
+in `splendid_slimes/models/item/plort` add `bunny.png`. `layer0` should be the path to your texture.
+
+```
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "splendid_slimes:item/plort/bunny"
+  }
+}
+```
+
+## Slime Assets
+in `splendid_slimes/textures/entity/slime` add `bunny.png` for the Slime's texture. Like the Plort, if needed you can use one of the pre-packaged assets for this [here](https://github.com/Chakyl/splendid-slimes/blob/main/src/main/resources/assets/splendid_slimes/textures/entity/slime/slimy.png).
+As a general tip, it's best to texture the Slime first, and then apply a 50-70% opacity to the opaque parts of the texture.
