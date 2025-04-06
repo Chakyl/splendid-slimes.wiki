@@ -9,9 +9,13 @@
 # Blocks
 
 ## Plort Press
-**Slime Hearts** can be made in a **Plort Press**
+**Slime Hearts** can be made in a **Plort Press** from **Plorts**, or by fusing two different items. This works like a Brewing Stand, where the item in the top slot is applied to the item in the bottom slot. 
+
 ## Plort Rippit
 **Plort Rippits** consume **Plorts**, turning them into items based off a weighted roll. For example, Weeping Plorts primarily turn into Ghast Tears, but have a low chance of turning into Crying Obsidian. Plorts can be inserted manually by right clicking the Rippit, or via automation such as hoppers.
 
 ## Slime Incubator
 **Slime Hearts** can be grown slowly inside of a **Slime Incubator**. When fully grown, they will automatically pop out of the device at their smallest size. Slime Hearts can be inserted manually by right clicking the Incubator, or via automation such as hoppers.
+
+## Corral Block & Pane
+To keep your Slimes safe and secure, it's best to keep them in a pen. **Corral Blocks & Corral Panes** conveniently cannot be crossed by Slimes, but allow players and mobs to cross. Powering them with a Redstone Signal prevents entities aside from players to cross it, just in case you don't want your Slime food to run away.
