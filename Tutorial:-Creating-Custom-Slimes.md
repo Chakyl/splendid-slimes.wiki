@@ -50,8 +50,14 @@ Inside of `bunny.json`, add the following:
 }
 ```
 
-- `breed` - ID of the slime breed. Should follow the same conventions as Minecraft IDs
-- `name` - Human readable Slime name
-- `color` - Hex code for the primary Slime color. This is used in a few places such as Slime Hearts to reduce the amount of textures needed to be created
+- `breed` - ID of the slime breed. Should follow the same conventions as Minecraft IDs.
+- `name` - Human readable Slime name.
+- `color` - Hex code for the primary Slime color. This is used in a few places such as Slime Hearts to reduce the amount of textures needed to be created.
 - `diet` - Description of the foods Slimes eat for players using Jade (See image). Be as vague or mysterious as you'd like.
-![image](https://github.com/user-attachments/assets/9b7d52d8-5a27-48f3-98dc-d04a885b8103)
+  - ![image](https://github.com/user-attachments/assets/9b7d52d8-5a27-48f3-98dc-d04a885b8103)
+- *`foods` - Array of `item` or `tag`s that set which foods the Slime will eat or target.
+- *`favorite_food` - The food item that will make the Slime produce double Plorts when eaten. This food should be included in `foods`!
+- *`entities` - Array of entities that Slime will target, attack, and eat.
+- *`favorite_entity` - The entity that will make the Slime produce double Plorts when eaten. This entity should be included in `entities`!
+-  *`negative_emit_effects` - Array of effects that will be emitted in a radius around the Slime when its happiness is low
+-  *`positive_emit_effects` - Array of effects that will be emitted in a radius around the Slime when its happiness is high
