@@ -63,3 +63,35 @@ Inside of `bunny.json`, add the following:
 -  *`positive_emit_effects` - Array of effects that will be emitted in a radius around the Slime when its happiness is high
 
 *This property is optional, though you should at least have one food/entity included so the Slime can eat.
+
+# Recipes
+## Plort Ripping
+**Plort Rippits** have recipe types defined that can be used to turn Plorts into resources. These can be placed in the `recipes` directory of your datapack (e.x: `bunny_plort_ripping.json`, and has the following schema:
+
+```
+{
+  "type": "splendid_slimes:plort_ripping",
+  "ingredient": {
+    "item": "splendid_slimes:plort",
+    "nbt": {
+      "plort": {
+        "id": "splendid_slimes:bunny"
+      }
+    }
+  },
+  "results": [
+    {
+      "item": "minecraft:rabbit_hide",
+      "count": 2,
+      "weight": 3
+    },
+
+    {
+      "item": "minecraft:rabbit_foot",
+      "count": 1,
+      "weight": 1
+    }
+  ]
+}
+```
+- `type` - Must be set to `splendid_slimes:plort_ripping`
