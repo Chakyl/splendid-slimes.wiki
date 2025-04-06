@@ -7,6 +7,7 @@ Before you ready the rest of this tutorial, you should have a basic understand o
 - Resource packs and how to load them: https://minecraft.wiki/w/Resource_pack
   - Guided tutorial: https://minecraft.wiki/w/Tutorial:Creating_a_resource_pack
 - Basic texturing skills for Plort and Slime textures
+- If you're making a ton of custom slimes, a datagen system will make writing the json less tedious.
 
 In the following example, we will be making a "Bunny Slime" breed.
 
