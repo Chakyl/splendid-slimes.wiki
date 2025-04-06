@@ -5,6 +5,10 @@
 
 ## Largo Slimes
 **Largo Slimes** are combinations made when a **Pure Slime** eats a Plort of another Breed. They inherit the diet, favorite food, and Plorts produced of each breed, making them the best in terms of farming.
+
+## Tarr Slimes
+When a **Largo Slimes** feeds on a third type of Plort, it will turn into a Tarr. These evil Slimes feed on Largos, Pure Slimes, and Players, growing in size after feeding and corrupting eaten slimes into Tarrs. Keep your farming area tidy to prevent these monsters from being born.
+
 # Feeding Slimes
 Each breed of Slime will have a specific diet that is shown when hovering over them using mods like [Jade](https://www.curseforge.com/minecraft/mc-mods/jade). When fed an item or mob they eat, the following happens:
 - If the Slime is less than its max size (3 for "Pure" slimes), the Slime will grow.
