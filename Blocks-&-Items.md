@@ -8,5 +8,10 @@
 
 # Blocks
 
+## Plort Press
+**Slime Hearts** can be made in a **Plort Press**
 ## Plort Rippit
-**Plort Rippits** consume **Plorts**, turning them into items based off a weighted 
+**Plort Rippits** consume **Plorts**, turning them into items based off a weighted roll. For example, Weeping Plorts primarily turn into Ghast Tears, but have a low chance of turning into Crying Obsidian. Plorts can be inserted manually by right clicking the Rippit, or via automation such as hoppers.
+
+## Slime Incubator
+**Slime Hearts** can be grown slowly inside of a **Slime Incubator**. When fully grown, they will automatically pop out of the device at their smallest size. Slime Hearts can be inserted manually by right clicking the Incubator, or via automation such as hoppers.
