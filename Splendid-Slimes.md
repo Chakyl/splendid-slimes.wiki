@@ -22,3 +22,5 @@ A Slime may have a favorite food in either item form, entity form, or both. When
 
 Experiment with a Slimes diet and deduce their favorite foods!
 
+## Happiness
+WIP
