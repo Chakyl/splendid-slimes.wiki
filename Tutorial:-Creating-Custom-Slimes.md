@@ -19,7 +19,7 @@ Inside of `bunny.json`, add the following:
 ```
 {
   "breed": "bunny",
-  "name": "Bunny",
+  "name": "slime.splendid_slimes.bunny",
   "color": "#644d38",
   "diet": "Carrots",
   "foods": [
@@ -52,7 +52,7 @@ Inside of `bunny.json`, add the following:
 ```
 
 - `breed` - ID of the slime breed. Should follow the same conventions as Minecraft IDs.
-- `name` - Human readable Slime name.
+- `name` - Slime name Component. It's best to use a translation key instead of just a string so others can make translations.
 - `color` - Hex code for the primary Slime color. This is used in a few places such as Slime Hearts to reduce the amount of textures needed to be created.
 - `diet` - Description of the foods Slimes eat for players using Jade (See image). Be as vague or mysterious as you'd like.
   - ![image](https://github.com/user-attachments/assets/9b7d52d8-5a27-48f3-98dc-d04a885b8103)
