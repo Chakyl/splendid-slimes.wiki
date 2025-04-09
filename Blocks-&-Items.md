@@ -9,7 +9,7 @@
 # Blocks
 
 ## Plort Press
-![plort_press](https://github.com/user-attachments/assets/9a1a01e2-3077-4521-9510-7268ceadf305)
+![plort_press](https://github.com/user-attachments/assets/9a5db957-63f6-4f7b-a1bb-0fc454e5aae0)
 
 **Slime Hearts**
  can be made in a **Plort Press** from **Plorts**, or by fusing two different items. This works like a Brewing Stand, where the item in the top slot is applied to the item in the bottom slot. 
@@ -23,6 +23,6 @@
 **Slime Hearts** can be grown slowly inside of a **Slime Incubator**. When fully grown, they will automatically pop out of the device at their smallest size. Slime Hearts can be inserted manually by right clicking the Incubator, or via automation such as hoppers.
 
 ## Corral Block & Pane
-![corral_block](https://github.com/user-attachments/assets/0df27fb9-b670-4f53-a32a-d58c5bab23e9)
+![corral_block](https://github.com/user-attachments/assets/e42e5541-a76e-46fe-b2dc-ed3b29432713)
 
 To keep your Slimes safe and secure, it's best to keep them in a pen. **Corral Blocks & Corral Panes** conveniently cannot be crossed by Slimes, but allow players and mobs to cross. Powering them with a Redstone Signal prevents entities aside from players to cross it, just in case you don't want your Slime food to run away.
