@@ -18,7 +18,7 @@
 **Plort Rippits** consume **Plorts**, turning them into items based off a weighted roll. For example, Weeping Plorts primarily turn into Ghast Tears, but have a low chance of turning into Crying Obsidian. Plorts can be inserted manually by right clicking the Rippit, or via automation such as hoppers.
 
 ## Slime Incubator
-![slime_incubator](https://github.com/user-attachments/assets/6a844bea-380a-4f0b-856f-d0a86da59b18)
+![slime_incubator](https://github.com/user-attachments/assets/a1ec6e5b-ec2a-4302-a553-a2cdec7e8a7f)
 
 **Slime Hearts** can be grown slowly inside of a **Slime Incubator**. When fully grown, they will automatically pop out of the device at their smallest size. Slime Hearts can be inserted manually by right clicking the Incubator, or via automation such as hoppers.
 
