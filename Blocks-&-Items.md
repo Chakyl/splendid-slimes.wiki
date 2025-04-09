@@ -1,13 +1,9 @@
 # Items
 
 ## Plorts
-![plort](https://github.com/user-attachments/assets/f978c1fa-5ae5-4fd6-af14-aaa1037af552)
-
 **Plorts** are the "waste" of Slimes, produced when the same type of Slime eats a food. They can be turned into resources using a **Plort Rippit**, or turned into more Slimes using a **Plort Press**.
 
 ## Slime Heart
-![slime_heart](https://github.com/user-attachments/assets/4e8cb1d8-2ac9-4603-8f1c-b1d58544cac2)
-
 **Slime Hearts** are the embryonic form of Slimes. When placed in an a ** Slime Incubator**, they will slowly grow into a Slime! They can be made in a **Plort Press**.
 
 # Blocks
