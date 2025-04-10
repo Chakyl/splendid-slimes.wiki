@@ -25,6 +25,6 @@
 **Slime Hearts** can be grown slowly inside of a **Slime Incubator**. When fully grown, they will automatically pop out of the device at their smallest size. Slime Hearts can be inserted manually by right clicking the Incubator, or via automation such as hoppers.
 
 ## Corral Block & Pane
-![corral_block](https://github.com/user-attachments/assets/e42e5541-a76e-46fe-b2dc-ed3b29432713)
+![corral_block](https://github.com/user-attachments/assets/55119fef-a066-430f-acb9-b743ae1f547f)
 
 To keep your Slimes safe and secure, it's best to keep them in a pen. **Corral Blocks & Corral Panes** conveniently cannot be crossed by Slimes, but allow players and mobs to cross. Powering them with a Redstone Signal prevents entities aside from players to cross it, just in case you don't want your Slime food to run away.
