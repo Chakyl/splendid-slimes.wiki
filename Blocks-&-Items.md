@@ -15,6 +15,8 @@
  can be made in a **Plort Press** from **Plorts**, or by fusing two different items. This works like a Brewing Stand, where the item in the top slot is applied to the item in the bottom slot. 
 
 ## Plort Rippit
+![plort_rippit](https://github.com/user-attachments/assets/a1f879bc-16d2-4897-8731-c8e1311ee917)
+
 **Plort Rippits** consume **Plorts**, turning them into items based off a weighted roll. For example, Weeping Plorts primarily turn into Ghast Tears, but have a low chance of turning into Crying Obsidian. Plorts can be inserted manually by right clicking the Rippit, or via automation such as hoppers.
 
 ## Slime Incubator
