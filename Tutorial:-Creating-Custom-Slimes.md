@@ -205,5 +205,8 @@ in `splendid_slimes/models/item/plort` add `bunny.png`. `layer0` should be the p
 ```
 
 ## Slime Assets
-in `splendid_slimes/textures/entity/slime` add `bunny.png` for the Slime's texture. Like the Plort, if needed you can use one of the pre-packaged assets for this [here](https://github.com/Chakyl/splendid-slimes/blob/main/src/main/resources/assets/splendid_slimes/textures/entity/slime/slimy.png).
+in `splendid_slimes/textures/entity/slime` add `bunny.png` for the Slime's texture. Like the Plort, if needed you can use one of the pre-packaged assets for this [here](https://github.com/Chakyl/splendid-slimes/blob/main/src/main/resources/assets/splendid_slimes/textures/entity/slime/slimy.png). For example, if you're making an Iron slime, it would be easiest to recolor the [gold](https://github.com/Chakyl/splendid-slimes/blob/main/src/main/resources/assets/splendid_slimes/textures/entity/slime/gold.png) slime 
 As a general tip, it's best to texture the Slime first, and then apply a 50-70% opacity to the opaque parts of the texture.
+
+## Hats
+For Slime `hat`s, you can choose any item or block item, even modded. If you want to take this a step further, you can use something like [KubeJs to register your own custom blocks](https://kubejs.com/wiki/tutorials/block-registry) for Slimes like some of the ones included in the mod.
