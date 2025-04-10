@@ -73,7 +73,7 @@ Inside of `bunny.json`, add the following:
 - *`hat_x_offset` - X offset applied to the hat. (Default: 0)
 - *`hat_y_offset` - Y offset applied to the hat. (Default: -1.0)
 - *`hat_z_offset` - Z offset applied to the hat. (Default: 0.04)
-- `diet` - Description of the foods Slimes eat for players using Jade (See image). Be as vague or mysterious as you'd like.
+- `diet` - Component of the foods Slimes eat for players using Jade (See image). Be as vague or mysterious as you'd like. Like the `name` field, use a translation key!
   - ![image](https://github.com/user-attachments/assets/9b7d52d8-5a27-48f3-98dc-d04a885b8103)
 - *`foods` - Array of `item` or `tag`s that set which foods the Slime will eat or target.
 - *`favorite_food` - The food item that will make the Slime produce double Plorts when eaten. This food should be included in `foods`!
