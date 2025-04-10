@@ -67,7 +67,7 @@ Inside of `bunny.json`, add the following:
 - `breed` - ID of the slime breed. Should follow the same conventions as Minecraft IDs.
 - `name` - Slime name Component. It's best to use a translation key instead of just a string so others can make translations.
 - `color` - Hex code for the primary Slime color. This is used in a few places such as Slime Hearts to reduce the amount of textures needed to be created.
-` `hat` - Item rendered as a "hat" aka on top of the slime (by default). This is passed to the Largo so it's required.
+- ` `hat` - Item rendered as a "hat" aka on top of the slime (by default). This is passed to the Largo so it's required.
 - *`hat_scale` - Scale applied to the hat when it is being rendered. This and the below `hat` options allow adjusting of positioning. (Default: 1)
 - *`hat_x_offset` - X offset applied to the hat. (Default: 0)
 - *`hat_y_offset` - Y offset applied to the hat. (Default: -1.0)
