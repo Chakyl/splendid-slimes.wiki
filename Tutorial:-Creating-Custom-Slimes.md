@@ -69,9 +69,10 @@ Inside of `bunny.json`, add the following:
 - `name` - Slime name Component. It's best to use a translation key instead of just a string so others can make translations.
 - `color` - Hex code for the primary Slime color. This is used in a few places such as Slime Hearts to reduce the amount of textures needed to be created.
 ` `hat` - Item rendered as a "hat" aka on top of the slime (by default). This is passed to the Largo so it's required.
-- *`hat_scale`
-- *`hat_scale`
-- *`hat_scale`
+- *`hat_scale` - Scale applied to the hat when it is being rendered. This and the below `hat` options allow adjusting of positioning. (Default: 1)
+- *`hat_x_offset` - X offset applied to the hat when it is being rendered. (Default: 0)
+- *`hat_y_offset` - Y offset applied to the hat when it is being rendered. (Default: -1.0)
+- *`hat_z_offset` - Z offset applied to the hat when it is being rendered. (Default: 0.04)
 - `diet` - Description of the foods Slimes eat for players using Jade (See image). Be as vague or mysterious as you'd like.
   - ![image](https://github.com/user-attachments/assets/9b7d52d8-5a27-48f3-98dc-d04a885b8103)
 - *`foods` - Array of `item` or `tag`s that set which foods the Slime will eat or target.
