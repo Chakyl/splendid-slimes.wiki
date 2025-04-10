@@ -27,7 +27,7 @@ Inside of `bunny.json`, add the following:
   "hat_scale": 1.0,
   "hat_x_offset": 0,
   "hat_y_offset": -1.0,
-  "hat_z_offset": 0.04,
+  "hat_z_offset": -0.05,
   "diet": "diet.splendid_slime.bunny",
   "foods": [
     { "item": "minecraft:carrot" },
@@ -71,7 +71,7 @@ Inside of `bunny.json`, add the following:
 - *`hat_scale` - Scale applied to the hat when it is being rendered. This and the below `hat` options allow adjusting of positioning. (Default: 1)
 - *`hat_x_offset` - X offset applied to the hat. (Default: 0)
 - *`hat_y_offset` - Y offset applied to the hat. (Default: -1.0)
-- *`hat_z_offset` - Z offset applied to the hat. (Default: 0.04)
+- *`hat_z_offset` - Z offset applied to the hat. (Default: -0.05)
 - `diet` - Component of the foods Slimes eat for players using Jade (See image). Be as vague or mysterious as you'd like. Like the `name` field, use a translation key!
   - ![image](https://github.com/user-attachments/assets/9b7d52d8-5a27-48f3-98dc-d04a885b8103)
 - *`foods` - Array of `item` or `tag`s that set which foods the Slime will eat or target.
