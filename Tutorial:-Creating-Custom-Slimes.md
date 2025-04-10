@@ -21,7 +21,14 @@ Inside of `bunny.json`, add the following:
   "breed": "bunny",
   "name": "slime.splendid_slimes.bunny",
   "color": "#644d38",
-  "diet": "Carrots",
+  "hat": {
+    "item": "minecraft:carrot"
+  },
+  "hat_scale": 1.0,
+  "hat_x_offset": 0,
+  "hat_y_offset": -1.0,
+  "hat_z_offset": 0.04,
+  "diet": "diet.splendid_slime.bunny",
   "foods": [
     { "item": "minecraft:carrot" },
     { "item": "minecraft:golden_carrot" }
@@ -34,6 +41,14 @@ Inside of `bunny.json`, add the following:
       "minecraft:cave_spider"
   ],
   "favorite_entity": "minecraft:cave_spider",
+
+  "positive_emit_effects": [
+    {
+      "effect": "minecraft:luck",
+      "duration": 300,
+      "amplifier": 0
+    }
+  ],
   "negative_emit_effects": [
     {
       "effect": "minecraft:unluck",
@@ -41,12 +56,11 @@ Inside of `bunny.json`, add the following:
       "amplifier": 0
     }
   ],
-  "positive_emit_effects": [
-    {
-      "effect": "minecraft:luck",
-      "duration": 300,
-      "amplifier": 0
-    }
+  "positive_commands": [
+    "say click clack rabbit that goes jump"
+  ]
+  "negative_commands": [
+    "tp @e[distance=..16] @e[limit=1,sort=nearest]"
   ]
 }
 ```
@@ -54,15 +68,20 @@ Inside of `bunny.json`, add the following:
 - `breed` - ID of the slime breed. Should follow the same conventions as Minecraft IDs.
 - `name` - Slime name Component. It's best to use a translation key instead of just a string so others can make translations.
 - `color` - Hex code for the primary Slime color. This is used in a few places such as Slime Hearts to reduce the amount of textures needed to be created.
+` `hat` - Item rendered as a "hat" aka on top of the slime (by default). This is passed to the Largo so it's required.
+- *`hat_scale`
+- *`hat_scale`
+- *`hat_scale`
 - `diet` - Description of the foods Slimes eat for players using Jade (See image). Be as vague or mysterious as you'd like.
   - ![image](https://github.com/user-attachments/assets/9b7d52d8-5a27-48f3-98dc-d04a885b8103)
 - *`foods` - Array of `item` or `tag`s that set which foods the Slime will eat or target.
 - *`favorite_food` - The food item that will make the Slime produce double Plorts when eaten. This food should be included in `foods`!
 - *`entities` - Array of entities that Slime will target, attack, and eat.
 - *`favorite_entity` - The entity that will make the Slime produce double Plorts when eaten. This entity should be included in `entities`!
--  *`negative_emit_effects` - Array of effects that will be emitted in a radius around the Slime when its happiness is low
--  *`positive_emit_effects` - Array of effects that will be emitted in a radius around the Slime when its happiness is high
-
+- *`positive_emit_effects` - Array of effects that will be emitted in a radius around the Slime when its happiness is high
+- *`negative_emit_effects` - Array of effects that will be emitted in a radius around the Slime when its happiness is low
+- *`positiveCommands` List of commands that will be executed as the Slime when its happiness is high
+- *`negativeCommands` List of commands that will be executed as the Slime when its happiness is low
 *This property is optional, though you should at least have one food/entity included so the Slime can eat.
 
 # Recipes
