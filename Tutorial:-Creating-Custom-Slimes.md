@@ -41,7 +41,6 @@ Inside of `bunny.json`, add the following:
       "minecraft:cave_spider"
   ],
   "favorite_entity": "minecraft:cave_spider",
-
   "positive_emit_effects": [
     {
       "effect": "minecraft:luck",
