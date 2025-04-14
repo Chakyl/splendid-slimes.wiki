@@ -23,4 +23,12 @@ A Slime may have a favorite food in either item form, entity form, or both. When
 Experiment with a Slimes diet and deduce their favorite foods!
 
 ## Happiness
-WIP
+Slimes have a happiness value that will raise or lower depending on certain actions that take place. When a Slime spawns into the world, it will have half of the maximum. The happiness system is a work in progress that will be gradually expanded upon.
+
+## Raising/Lowering
+Slimes will increase in happiness whenever they are fed, and decrease when they're hungry. When killed, a Slime's happiness will greatly decrease. 
+
+## Consequences
+The more happy a Slime is, the more it will perform it's positive effects. The less happy it is, the more it performs negative ones. 
+
+At extremely low levels of happiness, Slimes attack the player.
