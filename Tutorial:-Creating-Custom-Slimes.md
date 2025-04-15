@@ -122,17 +122,15 @@ Each Slime should have a recipe for turning Plorts into Slime Hearts. The Plort 
 ```
 {
   "type": "splendid_slimes:plort_pressing",
-  "ingredients": [
-    {
-      "count": 64,
-      "item": "splendid_slimes:plort",
-      "nbt": {
-        "plort": {
-          "id": "splendid_slimes:bunny"
-        }
-      }
-    }
-  ],
+  "ingredient": {
+    "count": 64,
+    "item": "splendid_slimes:plort",
+    "nbt": {
+      "plort": {
+        "id": "splendid_slimes:bunny"
+       }
+     }
+   },
   "result": {
     "item": "splendid_slimes:slime_heart",
     "nbt": {
@@ -144,7 +142,7 @@ Each Slime should have a recipe for turning Plorts into Slime Hearts. The Plort 
 }
 ```
 - `type` - Must be set to `splendid_slimes:plort_pressing`.
-- `ingredients` - An array of items for the input (top slot). This is an array right now to support multiple inputs (possibly) in the future, but for now only supports 1.
+- `ingredient` - Item for the input (top slot).
 - `result` - The resulting heart in the output slot.
 
 ### Fusion
