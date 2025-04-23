@@ -21,6 +21,9 @@ Inside of `bunny.json`, add the following:
   "breed": "bunny",
   "name": "slime.splendid_slimes.bunny",
   "color": "#644d38",
+  "particle": {
+    "item": "minecraft:wool"
+  },
   "hat": {
     "item": "minecraft:carrot"
   },
@@ -67,7 +70,8 @@ Inside of `bunny.json`, add the following:
 - `breed` - ID of the slime breed. Should follow the same conventions as Minecraft IDs.
 - `name` - Slime name Component. It's best to use a translation key instead of just a string so others can make translations.
 - `color` - Hex code for the primary Slime color. This is used in a few places such as Slime Hearts to reduce the amount of textures needed to be created.
-- `hat` - Item rendered as a "hat" aka on top of the slime (by default). This is passed to the Largo so it's required.
+- `particle` - The item used as a particle when the Slime jumps. Defaults to its plort.
+- `hat` - Item rendered as a "hat" aka on top of the Slime (by default) that is passed to the Largo.
 - *`hat_scale` - Scale applied to the hat when it is being rendered. This and the below `hat` options allow adjusting of positioning. (Default: 1)
 - *`hat_x_offset` - X offset applied to the hat. (Default: 0)
 - *`hat_y_offset` - Y offset applied to the hat. (Default: -1.0)
@@ -207,4 +211,4 @@ in `splendid_slimes/textures/entity/slime` add `bunny.png` for the Slime's textu
 As a general tip, it's best to texture the Slime first, and then apply a 50-70% opacity to the opaque parts of the texture.
 
 ## Hats
-For Slime `hat`s, you can choose any item or block item, even modded. If you want to take this a step further, you can use something like [KubeJs to register your own custom blocks](https://kubejs.com/wiki/tutorials/block-registry) for Slimes like some of the ones included in the mod.
+For Slime `hat`s, you can choose any item or block item, even modded. If you want to make your own custom hat, you can provide the model json in `assets/splendid_slimes/moodel/item/hat` like the [built-in ones](https://github.com/Chakyl/splendid-slimes/tree/main/src/main/resources/assets/splendid_slimes/models/item/hat). they are for Slimes like some of the ones included in the mod.
