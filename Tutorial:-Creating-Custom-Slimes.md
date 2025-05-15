@@ -93,6 +93,8 @@ Inside of `bunny.json`, add the following:
 - *`negative_emit_effects` - Array of effects that will be emitted in a radius around the Slime when its happiness is low
 - *`positiveCommands` List of commands that will be executed as the Slime when its happiness is high
 - *`negativeCommands` List of commands that will be executed as the Slime when its happiness is low
+- *`attackCommands` List of commands that will be executed every 30 seconds when it is targeting a `hostile_to_entities` entity.
+
 *This property is optional, though you should at least have one food/entity included so the Slime can eat.
 
 # Recipes
