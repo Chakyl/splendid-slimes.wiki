@@ -25,10 +25,30 @@ Experiment with a Slimes diet and deduce their favorite foods!
 ## Happiness
 Slimes have a happiness value that will raise or lower depending on certain actions that take place. When a Slime spawns into the world, it will have half of the maximum. The happiness system is a work in progress that will be gradually expanded upon.
 
-## Raising/Lowering
-Slimes will increase in happiness whenever they are fed, and decrease when they're hungry. When killed, a Slime's happiness will greatly decrease. 
+### Increasing Happiness
+A Slime's Happiness will increase from the following events:
+- When it feeds. Eating its favorite food will double the increase.
+- When feeding near at least 3 Slimes of the same breed (including largo) it will get a small happiness boost. It will gain a bigger boost when near 6-7.
 
-## Consequences
-The more happy a Slime is, the more it will perform it's positive effects. The less happy it is, the more it performs negative ones. 
+### Decreasing Happiness 
+A Slime's happiness will decrease from the following events:
+- Slimes Happiness gradually decreases when in a starving state.
+- When killed, a Slime's happiness will greatly decrease.
+- When fed, if a Slime is crowded (Near 8 or more Slimes of the same breed) happiness will greatly decrease.
 
-At extremely low levels of happiness, Slimes attack the player.
+## States
+A Slime has 3 different happiness states: **Happy**, **Neutral**, **Sad**, and **Furious**. Each state will cause or limit certain behaviors.
+
+### Happy
+Happy Slimes will perform their specified positive behaviors if they exist! The more happy a Slime is, the more it will perform it's positive effects.
+
+### Neutral
+The basic happiness state of a Slime. It won't perform any negative behaviors, but it won't perform any positive ones either.
+
+Incubated Slimes are born in this state!
+
+### Sad
+Sad Slimes will still produce Plorts, but they won't be happy about it. They'll perform negative behaviors more and more as their happiness decreases.
+
+### Furious
+At extremely low levels of happiness, Slimes will attack the player. They will frequently perform negative behaviors, won't produce Plorts, and won't turn into Largo Slimes. 
