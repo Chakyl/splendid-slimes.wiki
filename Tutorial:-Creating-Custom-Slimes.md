@@ -223,7 +223,7 @@ As a general tip, it's best to texture the Slime first, and then apply a 50-70% 
 For Slime `hat`s, you can choose any item or block item, even modded. If you want to make your own custom hat, you can provide the model json in `assets/splendid_slimes/moodel/item/hat` like the [built-in ones](https://github.com/Chakyl/splendid-slimes/tree/main/src/main/resources/assets/splendid_slimes/models/item/hat). they are for Slimes like some of the ones included in the mod.
 
 ## Lang
-A resource pack with a lang file is necessary for communicating information to the player. New Slimes will require the following translations:
+A resource pack with a lang file is necessary for communicating information to the player. New Slimes will require some info for JEI, which should contain some helpful info for your players:
 
 ```
 {
