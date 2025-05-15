@@ -20,9 +20,9 @@ Each breed of Slime will have a specific diet that is shown when hovering over t
 ## Favorite Food
 A Slime may have a favorite food in either item form, entity form, or both. When fed one of these, Slimes will produce an additional Plort for each breed.
 
-Experiment with a Slimes diet and deduce their favorite foods!
+Experiment with a Slimes diet and deduce their favorite foods! 
 
-## Happiness
+# Happiness
 Slimes have a happiness value that will raise or lower depending on certain actions that take place. When a Slime spawns into the world, it will have half of the maximum. The happiness system is a work in progress that will be gradually expanded upon.
 
 ### Increasing Happiness
