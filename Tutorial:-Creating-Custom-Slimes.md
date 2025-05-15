@@ -230,7 +230,7 @@ A resource pack with a lang file is necessary for communicating information to t
   "slime.splendid_slimes.bunny.info": "Hops around and has a good time! Can be found where Rabbits are!"
 }
 ```
-If you're using translation keys for the `name` and `diet`, you'll need to specify those as well:
+If you're using translation keys for the `name` and `diet` (Like in the above example), you'll need to specify those as well:
 ```
 {
   "diet.splendid_slimes.bunny": "Carrots",
