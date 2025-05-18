@@ -47,6 +47,13 @@ Inside of `bunny.json`, add the following:
   "hostile_to_entities": [
     "minecraft:villager"
   ],
+  "traits": ["moody"],
+  "innate_effects": [
+    {
+      "effect": "minecraft:jump_boost",
+      "amplifier": 2
+    }
+  ],
   "positive_emit_effects": [
     {
       "effect": "minecraft:luck",
@@ -54,6 +61,7 @@ Inside of `bunny.json`, add the following:
       "amplifier": 0
     }
   ],
+  "emit_effect_particle": "minecraft:angry_villager",
   "negative_emit_effects": [
     {
       "effect": "minecraft:unluck",
@@ -89,6 +97,9 @@ Inside of `bunny.json`, add the following:
 - *`entities` - Array of entities that Slime will target, attack, and eat.
 - *`favorite_entity` - The entity that will make the Slime produce double Plorts when eaten. This entity should be included in `entities`!
 - *`hostile_to_entities` - Array of entities that Slime will target, attack, **but not eat**. When a Slime is targeting one of these entities, it will store that entity's UUID in its nbt as `TargetEntity`. When not targeting, it will be set to `""`.
+- *`traits` - Array of Traits in lowecase. A list of currently implemented traits can be found [here](https://github.com/Chakyl/splendid-slimes/wiki/Slime-Traits#currently-implemented).
+- *`innate_effects` - Array of effects that will be infinitely given to the Slime. Does not accept a `duration`.
+- *`emit_effect_particle` - Particle used when a Slime performs negative/positive effects
 - *`positive_emit_effects` - Array of effects that will be emitted in a radius around the Slime when its happiness is high
 - *`negative_emit_effects` - Array of effects that will be emitted in a radius around the Slime when its happiness is low
 - *`positiveCommands` List of commands that will be executed as the Slime when its happiness is high
