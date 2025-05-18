@@ -2,6 +2,7 @@
 **Traits** are custom made behaviors that a specific breed of Slime may have. A given Slime can have any number of these traits, or none at all. Similar to other mechanics, Largo Slimes will have the traits of both breeds it contains. 
 
 # Trait List
+## Currently Implemented
 - **Aquatic** - Sinks in water and gets unhappy when not not in it.
 - **Explosive** - When hungry, Slime will periodically cause explosions that don't break blocks. Their frequency increases with hunger.
 - **Feral** - Slime will always attack the player.
@@ -13,4 +14,10 @@
 - **Moody** - Happiness increases and decreases are doubled
 - **Spiky** - Slime will hurt the player when they touch.
 - **Handy** - Slime holds items it picks up that it can't eat when not hungry.
- - **Defiant** - Slime will have a chance to survive a killing blow positively correlated to the damage of the attack.
+- **Defiant** - Slime will have a chance to survive a killing blow positively correlated to the damage of the attack.
+
+## Planned
+- **Pouncing** - Slime will jump directly towards things it targets.
+- **Stormy** - When hungry, Slime will periodically cause lightning strikes around it that prefer targeting entities and lightning rods.
+- **Photosynthesizing** - Slimes will get hungry faster when they can't see the sky.
+- **Floating** - Slime will occasionally float for a bit
