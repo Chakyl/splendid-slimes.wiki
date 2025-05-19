@@ -17,8 +17,7 @@
 - **Defiant** - Slime will have a chance to survive a killing blow positively correlated to the damage of the attack.
 
 ## Planned
-- **Optimist** - Slime will get a boost of happiness when furious
+- **Optimist** - Slime will get a boost of happiness when furious.
 - **Pouncing** - Slime will jump directly towards things it targets.
 - **Stormy** - When hungry, Slime will periodically cause lightning strikes around it that prefer targeting entities and lightning rods.
 - **Photosynthesizing** - Slimes will get hungry faster when they can't see the sky.
-- **Floating** - Slime will occasionally float for a bit
