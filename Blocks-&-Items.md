@@ -28,3 +28,13 @@
 ![corral_block](https://github.com/user-attachments/assets/55119fef-a066-430f-acb9-b743ae1f547f)
 
 To keep your Slimes safe and secure, it's best to keep them in a pen. **Corral Blocks & Corral Panes** conveniently cannot be crossed by Slimes, but allow players and mobs to cross. Powering them with a Redstone Signal prevents entities aside from players to cross it, just in case you don't want your Slime food to run away.
+
+## Slime Spawner
+![slime_spawner](https://github.com/user-attachments/assets/314595c0-27c8-41db-ad3f-80794184f63b)
+
+Out in the world you may encounter a Slime Spawner that spits out several Slimes! These are primarily a tool for datapack/modpack developers to add structures with Slimes in the world. 
+
+They can be placed in any direction, and can be customized in the following ways (Creative mode only):
+- **Slime Spawn Eggs** - Set the type of Slime to spawn
+- **Any type of Plort** - Increase Slimes spawned by 1
+- **Any type of Slime Heart** - Decrease Slimes spawned by 1
