@@ -13,7 +13,6 @@
 - **Largoless** - Slime cannot be made into a Largo. Its Plorts cannot make other Slimes into a Largo.
 - **Moody** - Happiness increases and decreases are doubled
 - **Spiky** - Slime will hurt the player when they touch.
-- **Handy** - Slime holds items it picks up that it can't eat when not hungry.
 - **Defiant** - Slime will have a chance to survive a killing blow positively correlated to the damage of the attack.
 
 ## Planned
