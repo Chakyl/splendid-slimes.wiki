@@ -14,9 +14,10 @@
 - **Moody** - Happiness increases and decreases are doubled
 - **Spiky** - Slime will hurt the player when they touch.
 - **Defiant** - Slime will have a chance to survive a killing blow positively correlated to the damage of the attack.
+- **Photosynthesizing** - Slimes will get hungry faster when they can't see the sky.
+- **Picky** - A Slime made into a largo will get angry if it eats from the same diet twice in a row.
 
 ## Planned
 - **Optimist** - Slime will get a boost of happiness when furious.
 - **Pouncing** - Slime will jump directly towards things it targets.
 - **Stormy** - When hungry, Slime will periodically cause lightning strikes around it that prefer targeting entities and lightning rods.
-- **Photosynthesizing** - Slimes will get hungry faster when they can't see the sky.
