@@ -7,7 +7,7 @@
 **Slime Hearts** are the embryonic form of Slimes. When placed in an a **Slime Incubator**, they will slowly grow into a Slime! They can be made in a **Plort Press**.
 
 ## Slime Candy
-**Slime Candy** are treats that greatly improve the happiness of Slimes when eaten. They can primarily be obtained by ripping Sweet **Plorts**.
+**Slime Candy** is a treat that greatly improve the happiness of Slimes when eaten. They can primarily be obtained by ripping Sweet **Plorts**.
 
 ## Slime Vac
 The **Slime Vac** can be used to scoop up Slimes or shoot them out! Food items or Slimes held in the opposing hand will be shot into the world. A key can be used to change the vac modes to only pick up items, Slimes, or both.
