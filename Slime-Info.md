@@ -34,7 +34,7 @@ A Slime's Happiness will increase from the following events:
 A Slime's happiness will decrease from the following events:
 - Slimes Happiness gradually decreases when in a starving state.
 - When killed, a Slime's happiness will greatly decrease.
-- When fed, if a Slime is crowded (Near 8 or more Slimes of the same breed) happiness will greatly decrease.
+- When fed, if a Slime is crowded (Near 9 or more Slimes of the same breed) happiness will greatly decrease.
 
 ## States
 A Slime has 3 different happiness states: **Happy**, **Neutral**, **Sad**, and **Furious**. Each state will cause or limit certain behaviors.
