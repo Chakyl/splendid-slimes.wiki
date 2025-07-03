@@ -29,7 +29,7 @@ Slimes have a happiness value that will raise or lower depending on certain acti
 A Slime's Happiness will increase from the following events:
 - When it feeds. Eating its favorite food will double the increase.
 - When feeding near at least 3 Slimes of the same breed (including largo) it will get a small happiness boost. It will gain a bigger boost when near 6-7.
-
+- When eating Slime Candy, Slimes will increase to the next happiness stage (e.x.: sad -> neutral)
 ### Decreasing Happiness 
 A Slime's happiness will decrease from the following events:
 - Slimes Happiness gradually decreases when in a starving state.
