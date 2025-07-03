@@ -10,10 +10,10 @@
 **Slime Candy** are treats that greatly improve the happiness of Slimes when eaten. They can primarily be obtained by ripping Sweet **Plorts**.
 
 ## Slime Vac
-**Slime Vacs** can be used to scoop up Slimes or shoot them out! Food items or Slimes held in the opposing hand will be shot into the world. A key can be used to change the vac modes to only pick up items, Slimes, or both.
+The **Slime Vac** can be used to scoop up Slimes or shoot them out! Food items or Slimes held in the opposing hand will be shot into the world. A key can be used to change the vac modes to only pick up items, Slimes, or both.
 
 ## Rocket Pod
-**Rocket Pod** create harmless explosions with high knockback when shot out of a **Slime Vac**. Maybe try aiming it at your feet...
+**Rocket Pods** create harmless explosions with high knockback when shot out of a **Slime Vac**. Maybe try aiming it at your feet...
 
 # Blocks
 
