@@ -16,7 +16,10 @@
 - **Defiant** - Slime will have a chance to survive a killing blow positively correlated to the damage of the attack.
 - **Photosynthesizing** - Slimes will get hungry faster when they can't see the sky.
 - **Picky** - A Slime made into a largo will get angry if it eats from the same diet twice in a row.
-
+- **Inverse** - Good effects will be performed when the Slime is Unhappy, and Bad will be performed when Sad.
+- **Nuclear** - When furious, Slime will burst apart and create a high powered explosion that break blocks.
+- **Putrid** - Increases strength of effects and doubles their duration.
+- **Weeping** - Periodically cries, filling the area with water. If there isn't enough space for its tears it will get sadder.
 ## Planned
 - **Optimist** - Slime will get a boost of happiness when furious.
 - **Pouncing** - Slime will jump directly towards things it targets.
