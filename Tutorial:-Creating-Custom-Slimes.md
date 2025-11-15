@@ -215,7 +215,7 @@ The final step is creating art for your custom Slime! Unlike the previous steps 
 in `splendid_slimes/textures/item/plort` add `bunny.png` for the Plort texture. If you aren't feeling particularly creative, you can recolor the basic Plort texture [here](https://github.com/Chakyl/splendid-slimes/blob/main/src/main/resources/assets/splendid_slimes/textures/item/plort/slimy.png). That said, for accessibility it's best to add a non-color detail so that color vision deficient players can differentiate between Plorts. 
 
 ### Model Json
-in `splendid_slimes/models/item/plort` add `bunny.png`. `layer0` should be the path to your texture.
+in `splendid_slimes/models/item/plort` add `bunny.json`. `layer0` should be the path to your texture.
 
 ```
 {
