@@ -37,3 +37,12 @@
 - **Optimist** - Slime will get a boost of happiness when furious.
 - **Pouncing** - Slime will jump directly towards things it targets.
 - **Stormy** - When hungry, Slime will periodically cause lightning strikes around it that prefer targeting entities and lightning rods.
+
+# Arbitrary Traits
+Are you a modpack author that's making custom Slime behaviors using commands or KubeJs? Passing in a trait to the trait array that doesn't exist already will allow you to define a custom trait for JEI/documentation purposes.
+
+The lang keys for this trait are as follows:
+```json
+  "trait.splendid_slimes.custom_trait.name": "Custom Trait Name",
+  "trait.splendid_slimes.custom_trait.info": "What the custom trait does.",
+```
