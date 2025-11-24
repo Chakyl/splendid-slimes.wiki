@@ -8,12 +8,8 @@
 - **Explosive** - When hungry, Slime will periodically cause explosions that don't break blocks. Their frequency increases with hunger.
 - **Nuclear** - When furious, Slime will burst apart and create a high powered explosion that break blocks.
 - **Feral** - Slime will always attack the player.
-- **Flaming** - Slime will light mobs it touches on fire. When hungry, Slime will periodically create fire. Their frequency increases with hunger. 
-- **Floating** - Slime will occasionally levitate for a few seconds.
-- **Handy** - Slime can be given item to hold. It will drop when killed or split.
-- **Moody** - Happiness increases and decreases are doubled
+- **Flaming** - Slime will light mobs it touches on fire. When hungry, Slime will periodically create fire. Their frequency increases with hunger.
 - **Spiky** - Slime will hurt the player when they touch.
-- **Defiant** - Slime will have a chance to survive a killing blow positively correlated to the damage of the attack.
 - **Inverse** - Good effects will be performed when the Slime is Unhappy, and Bad will be performed when Sad.
 - **Putrid** - Increases strength of effects and doubles their duration.
 - **Weeping** - Periodically cries, filling the area with water. If there isn't enough space for its tears it will get sadder.
@@ -28,6 +24,14 @@
 ###  Living Conditions
 - **Aquatic** - Sinks in water and gets unhappy when not not in it.
 - **Photosynthesizing** - Slimes will get hungry faster when they can't see the sky.
+- **Diverse** - Slime will get upset if it's not in close proximity to 3 unique breeds that aren't its own. 
+- **Floating** - Slime will occasionally levitate for a few seconds.
+
+### Other
+- **Defiant** - Slime will have a chance to survive a killing blow positively correlated to the damage of the attack.
+- **Handy** - Slime can be given item to hold. It will drop when killed or split.
+- **Moody** - Happiness increases and decreases are doubled
+- **Friendly** - Slime will follow nearby players.
 
 ## Planned
 - **Optimist** - Slime will get a boost of happiness when furious.
