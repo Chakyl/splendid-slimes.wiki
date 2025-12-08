@@ -1,4 +1,4 @@
-# Slime Types
+# Slime Categories
 
 ## Pure Slimes
 **Pure Slimes** only have one breed, and are the basic Slime that is produced from Slime Incubators. When fed a Plort of another Breed, they transform into a **Largo Slime**, and their max size increases to 4.
