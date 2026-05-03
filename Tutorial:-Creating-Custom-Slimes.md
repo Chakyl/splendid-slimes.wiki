@@ -71,7 +71,7 @@ Inside of `bunny.json`, add the following:
   ],
   "positive_commands": [
     "say click clack rabbit that goes jump"
-  ]
+  ],
   "negative_commands": [
     "tp @e[distance=..16] @e[limit=1,sort=nearest]"
   ],
