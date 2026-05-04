@@ -77,6 +77,20 @@ Inside of `bunny.json`, add the following:
   ],
   "attack_commands": [
     "summon zombie ~ ~ ~ {DeathLootTable:\"minecraft:empty\",Health:8f,ArmorItems:[{},{},{},{id:\"minecraft:slime_block\",Count:1b}],ArmorDropChances:[0.085F,0.085F,0.085F,0.000F],Attributes:[{Name:generic.max_health,Base:8}]}"
+  ],
+  "ravenous_foods": [
+    {
+      "food": {
+        "item": "minecraft:golden_carrot"
+      },
+      "hunger_amount": 500
+    },
+    {
+      "food": {
+        "item": "minecraft:carrot"
+      },
+      "hunger_amount": 200
+    }
   ]
 }
 ```
@@ -105,6 +119,7 @@ Inside of `bunny.json`, add the following:
 - *`positiveCommands` List of commands that will be executed as the Slime when its happiness is high
 - *`negativeCommands` List of commands that will be executed as the Slime when its happiness is low
 - *`attackCommands` List of commands that will be executed every 30 seconds when it is targeting a `hostile_to_entities` entity.
+- *`ravenous_foods` List of foods that interact with the `ravenous` trait. Not really required otherwise.
 
 *This property is optional, though you should at least have one food/entity included so the Slime can eat.
 
