@@ -20,6 +20,8 @@
 - **Foodporting** - Slime will teleport to food items and entities it targets to eat.
 - **Dominant** - Slimes of this breed will only ever eat from its diet when turned into a largo.
 - **Recessive** - Slimes of this breed will never eat from its diet when turned into a largo.
+- **Pompous** - Slime's favorite food no longer makes it drop double.
+- **Ravenous** - Will only drop plorts when its hunger bar is full. Each food in its diet feeds a different amount. (Defaults to config'd max value / 4, rounded)
 
 ###  Living Conditions
 - **Aquatic** - Sinks in water and gets unhappy when not not in it.
